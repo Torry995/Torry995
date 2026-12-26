@@ -1,5 +1,9 @@
 # Hi there, I'm Torry995! 👋
 
+### Tuezzz Web3 · Bitcoin reports
+
+Building a Bitcoin payment flow? I offer **$9.99 transaction reviews** and **$14.99 script research briefs**. Get a written breakdown by email, with no wallet connection. [See a worked fee example, read sample reports and request yours](https://tuezzz-bitcoin-reports.actualcourt64.chatgpt.site/?utm_source=github&utm_medium=profile&utm_campaign=bitcoin_reports).
+
 Welcome to my GitHub profile! I’m a passionate developer with a keen interest in open source and collaborative projects. Here are a few things that you might find interesting about me:
 
 - 🔭 I’m currently working on contributing to various open-source projects.
